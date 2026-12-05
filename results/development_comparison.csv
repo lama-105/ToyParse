@@ -1,0 +1,21 @@
+sentence,expected_parses,Baseline,VP-only,Improved
+the cat chased a dog,1,1,1,1
+the cat slept,1,1,1,1
+she will sleep,1,0,1,1
+he will run,1,0,1,1
+the bird flew,1,1,1,1
+the dog slept,1,1,1,1
+the beautiful girl saw a bird,1,0,1,1
+the small cat slept,1,0,1,1
+the happy boy laughed,1,0,1,1
+the dog chased the cat,1,1,1,1
+the boy saw the girl,1,1,1,1
+the girl and the boy laughed,1,0,1,1
+the chef cooked a meal and the girl smiled,1,0,1,1
+I saw the man with the telescope,2,0,1,2
+the boy saw the girl with the telescope,2,0,1,2
+the girl chased the cat with the stick,2,0,1,2
+the girl saw the man with the telescope,2,0,1,2
+the cat chased,0,0,0,0
+the the cat chased a dog,0,0,0,0
+the girl saw the,0,0,0,0

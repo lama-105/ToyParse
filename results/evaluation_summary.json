@@ -1,0 +1,13 @@
+{
+  "project": "ToyParse",
+  "dataset_size": 40,
+  "development_size": 20,
+  "test_size": 20,
+  "baseline_dev_accuracy": 0.45,
+  "vp_only_dev_accuracy": 0.8,
+  "improved_dev_accuracy": 1.0,
+  "final_test_accuracy": 0.85,
+  "final_test_correct": 17,
+  "diagnostic_failures_reviewed": 20,
+  "metric": "Parse Count Accuracy"
+}

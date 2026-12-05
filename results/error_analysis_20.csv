@@ -1,0 +1,21 @@
+sentence,category,actual_parses,error_type,possible_cause,review_status
+the dog barked loudly,Adverbs,0,No parse,Adverb structures not supported,Preliminary
+the girl smiled happily,Adverbs,0,No parse,Adverb structures not supported,Preliminary
+the boy ran quickly,Adverbs,0,No parse,Adverb structures not supported,Preliminary
+the bird sang beautifully,Adverbs,0,No parse,Adverb structures not supported,Preliminary
+she did not sleep,Negation,0,No parse,Negation structures not supported,Preliminary
+he will not run,Negation,0,No parse,Negation structures not supported,Preliminary
+the cat did not sleep,Negation,0,No parse,Negation structures not supported,Preliminary
+the dog is barking,Progressive,0,No parse,Progressive verb structures not supported,Preliminary
+the girl is smiling,Progressive,0,No parse,Progressive verb structures not supported,Preliminary
+the boy is running,Progressive,0,No parse,Progressive verb structures not supported,Preliminary
+the cat was sleeping,Progressive,0,No parse,Progressive verb structures not supported,Preliminary
+she has slept,Perfect,0,No parse,Perfect tense structures not supported,Preliminary
+the boy has eaten,Perfect,0,No parse,Perfect tense structures not supported,Preliminary
+the girl had smiled,Perfect,0,No parse,Perfect tense structures not supported,Preliminary
+did the dog bark,Questions,0,No parse,Question structures not supported,Preliminary
+will she sleep,Questions,0,No parse,Question structures not supported,Preliminary
+is the boy running,Questions,0,No parse,Question structures not supported,Preliminary
+does the cat sleep,Questions,0,No parse,Question structures not supported,Preliminary
+the boy gave the girl a book,Ditransitive,0,No parse,Double-object structures not supported,Preliminary
+the chef gave the boy a meal,Ditransitive,0,No parse,Double-object structures not supported,Preliminary

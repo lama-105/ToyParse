@@ -1,0 +1,21 @@
+sentence,structural_match
+the cat chased a dog,True
+the cat slept,True
+she will sleep,True
+he will run,True
+the bird flew,True
+the dog slept,True
+the beautiful girl saw a bird,True
+the small cat slept,True
+the happy boy laughed,True
+the dog chased the cat,True
+the boy saw the girl,True
+the girl and the boy laughed,True
+the chef cooked a meal and the girl smiled,True
+I saw the man with the telescope,True
+the boy saw the girl with the telescope,True
+the girl chased the cat with the stick,True
+the girl saw the man with the telescope,True
+the cat chased,True
+the the cat chased a dog,True
+the girl saw the,True

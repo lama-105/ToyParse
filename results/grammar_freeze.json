@@ -1,0 +1,7 @@
+{
+  "grammar_sha256": "aa7f5806a8f5708d628f4e9b50df85731ab3e8b5661d29a1c7ec432b4b2e03ce",
+  "development_accuracy": 1.0,
+  "development_sentences": 20,
+  "test_sentences": 20,
+  "status": "frozen"
+}

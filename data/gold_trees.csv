@@ -1,0 +1,41 @@
+sentence_id,sentence,category,expected_parses,gold_tree_1,gold_tree_2
+S01,the cat chased a dog,ordinary,1,(S (NP (Det the) (N cat)) (VP (VTr chased) (NP (Det a) (N dog)))),
+S02,the dog barked,ordinary,1,(S (NP (Det the) (N dog)) (VP (VIntr barked))),
+S03,the bird sang,ordinary,1,(S (NP (Det the) (N bird)) (VP (VIntr sang))),
+S04,the girl saw a bird,ordinary,1,(S (NP (Det the) (N girl)) (VP (VTr saw) (NP (Det a) (N bird)))),
+S05,the boy chased the cat,ordinary,1,(S (NP (Det the) (N boy)) (VP (VTr chased) (NP (Det the) (N cat)))),
+S06,the chef cooked a meal,ordinary,1,(S (NP (Det the) (N chef)) (VP (VTr cooked) (NP (Det a) (N meal)))),
+S07,the cat slept,ordinary,1,(S (NP (Det the) (N cat)) (VP (VIntr slept))),
+S08,the dog ran,ordinary,1,(S (NP (Det the) (N dog)) (VP (VIntr ran))),
+S09,she will sleep,ordinary,1,(S (NP (Pronoun she)) (VP (Modal will) (VBase sleep))),
+S10,he will run,ordinary,1,(S (NP (Pronoun he)) (VP (Modal will) (VBase run))),
+S11,the girl smiled,ordinary,1,(S (NP (Det the) (N girl)) (VP (VIntr smiled))),
+S12,the boy laughed,ordinary,1,(S (NP (Det the) (N boy)) (VP (VIntr laughed))),
+S13,the bird flew,ordinary,1,(S (NP (Det the) (N bird)) (VP (VIntr flew))),
+S14,the dog slept,ordinary,1,(S (NP (Det the) (N dog)) (VP (VIntr slept))),
+S15,the beautiful girl saw a bird,ordinary,1,(S (NP (Det the) (Adj beautiful) (N girl)) (VP (VTr saw) (NP (Det a) (N bird)))),
+S16,the small cat slept,ordinary,1,(S (NP (Det the) (Adj small) (N cat)) (VP (VIntr slept))),
+S17,the happy boy laughed,ordinary,1,(S (NP (Det the) (Adj happy) (N boy)) (VP (VIntr laughed))),
+S18,the chef prepared dinner,ordinary,1,(S (NP (Det the) (N chef)) (VP (VTr prepared) (NP (N dinner)))),
+S19,the girl chased the dog,ordinary,1,(S (NP (Det the) (N girl)) (VP (VTr chased) (NP (Det the) (N dog)))),
+S20,the dog chased the cat,ordinary,1,(S (NP (Det the) (N dog)) (VP (VTr chased) (NP (Det the) (N cat)))),
+S21,the bird saw the cat,ordinary,1,(S (NP (Det the) (N bird)) (VP (VTr saw) (NP (Det the) (N cat)))),
+S22,the boy saw the girl,ordinary,1,(S (NP (Det the) (N boy)) (VP (VTr saw) (NP (Det the) (N girl)))),
+S23,the cat and the dog slept,ordinary,1,(S (NP (NP (Det the) (N cat)) (Conj and) (NP (Det the) (N dog))) (VP (VIntr slept))),
+S24,the girl and the boy laughed,ordinary,1,(S (NP (NP (Det the) (N girl)) (Conj and) (NP (Det the) (N boy))) (VP (VIntr laughed))),
+S25,the dog barked and the cat slept,ordinary,1,(S (S (NP (Det the) (N dog)) (VP (VIntr barked))) (Conj and) (S (NP (Det the) (N cat)) (VP (VIntr slept)))),
+S26,the chef cooked a meal and the girl smiled,ordinary,1,(S (S (NP (Det the) (N chef)) (VP (VTr cooked) (NP (Det a) (N meal)))) (Conj and) (S (NP (Det the) (N girl)) (VP (VIntr smiled)))),
+S27,the beautiful bird sang,ordinary,1,(S (NP (Det the) (Adj beautiful) (N bird)) (VP (VIntr sang))),
+S28,I saw the man with the telescope,ambiguous,2,(S (NP (Pronoun i)) (VP (VP (VTr saw) (NP (Det the) (N man))) (PP (P with) (NP (Det the) (N telescope))))),(S (NP (Pronoun i)) (VP (VTr saw) (NP (NP (Det the) (N man)) (PP (P with) (NP (Det the) (N telescope))))))
+S29,the boy saw the girl with the telescope,ambiguous,2,(S (NP (Det the) (N boy)) (VP (VP (VTr saw) (NP (Det the) (N girl))) (PP (P with) (NP (Det the) (N telescope))))),(S (NP (Det the) (N boy)) (VP (VTr saw) (NP (NP (Det the) (N girl)) (PP (P with) (NP (Det the) (N telescope))))))
+S30,the girl saw the dog with the telescope,ambiguous,2,(S (NP (Det the) (N girl)) (VP (VP (VTr saw) (NP (Det the) (N dog))) (PP (P with) (NP (Det the) (N telescope))))),(S (NP (Det the) (N girl)) (VP (VTr saw) (NP (NP (Det the) (N dog)) (PP (P with) (NP (Det the) (N telescope))))))
+S31,the man saw the bird with the telescope,ambiguous,2,(S (NP (Det the) (N man)) (VP (VP (VTr saw) (NP (Det the) (N bird))) (PP (P with) (NP (Det the) (N telescope))))),(S (NP (Det the) (N man)) (VP (VTr saw) (NP (NP (Det the) (N bird)) (PP (P with) (NP (Det the) (N telescope))))))
+S32,the boy chased the dog with the stick,ambiguous,2,(S (NP (Det the) (N boy)) (VP (VP (VTr chased) (NP (Det the) (N dog))) (PP (P with) (NP (Det the) (N stick))))),(S (NP (Det the) (N boy)) (VP (VTr chased) (NP (NP (Det the) (N dog)) (PP (P with) (NP (Det the) (N stick))))))
+S33,the girl chased the cat with the stick,ambiguous,2,(S (NP (Det the) (N girl)) (VP (VP (VTr chased) (NP (Det the) (N cat))) (PP (P with) (NP (Det the) (N stick))))),(S (NP (Det the) (N girl)) (VP (VTr chased) (NP (NP (Det the) (N cat)) (PP (P with) (NP (Det the) (N stick))))))
+S34,the man saw the boy with the telescope,ambiguous,2,(S (NP (Det the) (N man)) (VP (VP (VTr saw) (NP (Det the) (N boy))) (PP (P with) (NP (Det the) (N telescope))))),(S (NP (Det the) (N man)) (VP (VTr saw) (NP (NP (Det the) (N boy)) (PP (P with) (NP (Det the) (N telescope))))))
+S35,the girl saw the man with the telescope,ambiguous,2,(S (NP (Det the) (N girl)) (VP (VP (VTr saw) (NP (Det the) (N man))) (PP (P with) (NP (Det the) (N telescope))))),(S (NP (Det the) (N girl)) (VP (VTr saw) (NP (NP (Det the) (N man)) (PP (P with) (NP (Det the) (N telescope))))))
+S36,the cat chased,ungrammatical,0,,
+S37,the the cat chased a dog,ungrammatical,0,,
+S38,she will slept,ungrammatical,0,,
+S39,the dog the cat chased,ungrammatical,0,,
+S40,the girl saw the,ungrammatical,0,,

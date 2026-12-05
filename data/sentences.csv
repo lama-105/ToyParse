@@ -1,0 +1,41 @@
+sentence,category,expected_parses
+the cat chased a dog,ordinary,1
+the dog barked,ordinary,1
+the bird sang,ordinary,1
+the girl saw a bird,ordinary,1
+the boy chased the cat,ordinary,1
+the chef cooked a meal,ordinary,1
+the cat slept,ordinary,1
+the dog ran,ordinary,1
+she will sleep,ordinary,1
+he will run,ordinary,1
+the girl smiled,ordinary,1
+the boy laughed,ordinary,1
+the bird flew,ordinary,1
+the dog slept,ordinary,1
+the beautiful girl saw a bird,ordinary,1
+the small cat slept,ordinary,1
+the happy boy laughed,ordinary,1
+the chef prepared dinner,ordinary,1
+the girl chased the dog,ordinary,1
+the dog chased the cat,ordinary,1
+the bird saw the cat,ordinary,1
+the boy saw the girl,ordinary,1
+the cat and the dog slept,ordinary,1
+the girl and the boy laughed,ordinary,1
+the dog barked and the cat slept,ordinary,1
+the chef cooked a meal and the girl smiled,ordinary,1
+the beautiful bird sang,ordinary,1
+I saw the man with the telescope,ambiguous,2
+the boy saw the girl with the telescope,ambiguous,2
+the girl saw the dog with the telescope,ambiguous,2
+the man saw the bird with the telescope,ambiguous,2
+the boy chased the dog with the stick,ambiguous,2
+the girl chased the cat with the stick,ambiguous,2
+the man saw the boy with the telescope,ambiguous,2
+the girl saw the man with the telescope,ambiguous,2
+the cat chased,ungrammatical,0
+the the cat chased a dog,ungrammatical,0
+she will slept,ungrammatical,0
+the dog the cat chased,ungrammatical,0
+the girl saw the,ungrammatical,0

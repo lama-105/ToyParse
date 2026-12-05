@@ -1,0 +1,21 @@
+sentence,category,expected_parses,actual_parses,correct
+the dog barked,ordinary,1,1,True
+the bird sang,ordinary,1,0,False
+the girl saw a bird,ordinary,1,1,True
+the boy chased the cat,ordinary,1,1,True
+the chef cooked a meal,ordinary,1,1,True
+the dog ran,ordinary,1,1,True
+the girl smiled,ordinary,1,1,True
+the boy laughed,ordinary,1,1,True
+the chef prepared dinner,ordinary,1,0,False
+the girl chased the dog,ordinary,1,1,True
+the bird saw the cat,ordinary,1,1,True
+the cat and the dog slept,ordinary,1,1,True
+the dog barked and the cat slept,ordinary,1,1,True
+the beautiful bird sang,ordinary,1,0,False
+the girl saw the dog with the telescope,ambiguous,2,2,True
+the man saw the bird with the telescope,ambiguous,2,2,True
+the boy chased the dog with the stick,ambiguous,2,2,True
+the man saw the boy with the telescope,ambiguous,2,2,True
+she will slept,ungrammatical,0,0,True
+the dog the cat chased,ungrammatical,0,0,True

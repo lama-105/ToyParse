@@ -1,0 +1,21 @@
+sentence,category,expected_parses,actual_parses,tree_candidates,review_status
+the cat chased a dog,ordinary,1,1,(S (NP (Det the) (N cat)) (VP (VTr chased) (NP (Det a) (N dog)))),Pending
+the cat slept,ordinary,1,1,(S (NP (Det the) (N cat)) (VP (VIntr slept))),Pending
+she will sleep,ordinary,1,1,(S (NP (Pronoun she)) (VP (Modal will) (VBase sleep))),Pending
+he will run,ordinary,1,1,(S (NP (Pronoun he)) (VP (Modal will) (VBase run))),Pending
+the bird flew,ordinary,1,1,(S (NP (Det the) (N bird)) (VP (VIntr flew))),Pending
+the dog slept,ordinary,1,1,(S (NP (Det the) (N dog)) (VP (VIntr slept))),Pending
+the beautiful girl saw a bird,ordinary,1,1,(S (NP (Det the) (Adj beautiful) (N girl)) (VP (VTr saw) (NP (Det a) (N bird)))),Pending
+the small cat slept,ordinary,1,1,(S (NP (Det the) (Adj small) (N cat)) (VP (VIntr slept))),Pending
+the happy boy laughed,ordinary,1,1,(S (NP (Det the) (Adj happy) (N boy)) (VP (VIntr laughed))),Pending
+the dog chased the cat,ordinary,1,1,(S (NP (Det the) (N dog)) (VP (VTr chased) (NP (Det the) (N cat)))),Pending
+the boy saw the girl,ordinary,1,1,(S (NP (Det the) (N boy)) (VP (VTr saw) (NP (Det the) (N girl)))),Pending
+the girl and the boy laughed,ordinary,1,1,(S (NP (NP (Det the) (N girl)) (Conj and) (NP (Det the) (N boy))) (VP (VIntr laughed))),Pending
+the chef cooked a meal and the girl smiled,ordinary,1,1,(S (S (NP (Det the) (N chef)) (VP (VTr cooked) (NP (Det a) (N meal)))) (Conj and) (S (NP (Det the) (N girl)) (VP (VIntr smiled)))),Pending
+I saw the man with the telescope,ambiguous,2,2,(S (NP (Pronoun i)) (VP (VP (VTr saw) (NP (Det the) (N man))) (PP (P with) (NP (Det the) (N telescope))))) || (S (NP (Pronoun i)) (VP (VTr saw) (NP (NP (Det the) (N man)) (PP (P with) (NP (Det the) (N telescope)))))),Pending
+the boy saw the girl with the telescope,ambiguous,2,2,(S (NP (Det the) (N boy)) (VP (VP (VTr saw) (NP (Det the) (N girl))) (PP (P with) (NP (Det the) (N telescope))))) || (S (NP (Det the) (N boy)) (VP (VTr saw) (NP (NP (Det the) (N girl)) (PP (P with) (NP (Det the) (N telescope)))))),Pending
+the girl chased the cat with the stick,ambiguous,2,2,(S (NP (Det the) (N girl)) (VP (VP (VTr chased) (NP (Det the) (N cat))) (PP (P with) (NP (Det the) (N stick))))) || (S (NP (Det the) (N girl)) (VP (VTr chased) (NP (NP (Det the) (N cat)) (PP (P with) (NP (Det the) (N stick)))))),Pending
+the girl saw the man with the telescope,ambiguous,2,2,(S (NP (Det the) (N girl)) (VP (VP (VTr saw) (NP (Det the) (N man))) (PP (P with) (NP (Det the) (N telescope))))) || (S (NP (Det the) (N girl)) (VP (VTr saw) (NP (NP (Det the) (N man)) (PP (P with) (NP (Det the) (N telescope)))))),Pending
+the cat chased,ungrammatical,0,0,,Pending
+the the cat chased a dog,ungrammatical,0,0,,Pending
+the girl saw the,ungrammatical,0,0,,Pending

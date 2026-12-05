@@ -1,0 +1,4 @@
+sentence,category,expected_parses,actual_parses,correct,reason,error_type
+the bird sang,ordinary,1,0,False,POS tagging error: sang tagged as NN instead of VBD,POS Tagging
+the chef prepared dinner,ordinary,1,0,False,Grammar limitation: bare noun NP is unsupported,Grammar Coverage
+the beautiful bird sang,ordinary,1,0,False,POS tagging error: sang tagged as NN instead of VBD,POS Tagging
